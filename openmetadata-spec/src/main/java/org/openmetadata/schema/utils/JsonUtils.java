@@ -370,7 +370,9 @@ public final class JsonUtils {
     if (path == null || path.isBlank()) {
       return false;
     }
-    if (path.endsWith("href")) {
+    if (path.endsWith("href")
+        || path.endsWith("/appliedBy")
+        || path.endsWith("/appliedAt")) {
       return true;
     }
     return READ_ONLY_PATCH_ROOT_FIELDS.stream()
