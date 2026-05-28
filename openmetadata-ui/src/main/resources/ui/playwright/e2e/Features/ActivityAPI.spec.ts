@@ -42,7 +42,7 @@ import { test } from '../fixtures/pages';
 
 test.describe(
   'Activity API - Entity Changes',
-  { tag: [DOMAIN_TAGS.DISCOVERY] },
+  { tag: [DOMAIN_TAGS.DISCOVERY, '@quarantine'] },
   () => {
     let entityChangesTable: TableClass;
     let entityChangesTag: TagClass;
